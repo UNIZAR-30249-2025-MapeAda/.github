@@ -94,7 +94,7 @@ Configura el archivo **appsettings.json** con la URL correspondiente del servido
 
 Levanta el servidor siguiendo las instrucciones de instalación y configuración disponibles en https://pygeoapi.io/ y edita el apartado de resources del archivo config.yml por lo siguiente:
 
-```json
+```yaml
 resources:
     espacios:
         type: collection
